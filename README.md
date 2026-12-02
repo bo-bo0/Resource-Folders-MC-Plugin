@@ -4,7 +4,7 @@
 
 <h1 align="center">Resource Folders</h1> 
 
-<b>Supported MCreator versions</b>: <code>2026.2</code>
+<b>Supported MCreator versions</b>: <code>2026.2</code>, <code>2026.3</code>
 
 Resource Folders is a MCreator plugin that adds folders to the **Resources**, **Element Tags**, and **Variables** tabs, making it much easier to organize large projects.
 

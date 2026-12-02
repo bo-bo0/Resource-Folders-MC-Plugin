@@ -8,6 +8,7 @@ import net.mcreator.workspace.resources.Animation;
 import net.mcreator.workspace.resources.Model;
 
 import java.util.HashSet;
+import java.util.List;
 import java.util.Set;
 
 public final class ResourceFolderUsageFinder
@@ -80,7 +81,7 @@ public final class ResourceFolderUsageFinder
                                 ReferencesFinder
                                         .searchSoundUsages(
                                                 workspace,
-                                                sound
+                                                List.of(sound)
                                         )
                         );
                     }
@@ -123,7 +124,7 @@ public final class ResourceFolderUsageFinder
                                 ReferencesFinder
                                         .searchAnimationUsages(
                                                 workspace,
-                                                animation
+                                                List.of(animation)
                                         )
                         );
                     }
@@ -146,7 +147,7 @@ public final class ResourceFolderUsageFinder
                                 ReferencesFinder
                                         .searchStructureUsages(
                                                 workspace,
-                                                structure
+                                                List.of(structure)
                                         )
                         );
                     }
