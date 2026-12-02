@@ -747,7 +747,7 @@ public final class ResourceFolderPanel
             for (var variable : variables)
             {
                 references.addAll(ReferencesFinder.searchGlobalVariableUsages(
-                        workspace, variable.getName()));
+                        workspace, List.of(variable.getName())));
             }
         }
         finally
